@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luna · 个人主页</title>
+  <meta name="description" content="Luna 的个人主页与作品集" />
+  <meta property="og:title" content="Luna · 个人主页" />
+  <meta property="og:description" content="Luna 的个人主页与作品集" />
+  <meta property="og:type" content="website" />
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container row between center">
+      <a class="logo" href="#">Luna</a>
+      <nav class="nav">
+        <a href="#about">关于我</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Hi，我是 <span class="brand">Luna</span> 👋</h1>
+        <p class="lead">
+          这是我的个人网页。这里会分享我在数据分析 / 机器学习 / 可视化方面的作品与笔记。
+        </p>
+        <div class="cta">
+          <a class="btn" href="#projects">查看项目</a>
+          <a class="btn secondary" href="#contact">联系我</a>
+        </div>
+      </div>
+      <div class="bg"></div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>关于我</h2>
+        <p>
+          （把这段话改成你的自我介绍）我擅长使用 Python / R / SQL 做数据分析，
+          也会用 Tableau/Power BI 做数据可视化。目前在学习机器学习项目实践，
+          欢迎交流合作～
+        </p>
+        <ul class="meta">
+          <li>所在城市：Singapore</li>
+          <li>领域兴趣：Data Analytics · ML · Visualization</li>
+          <li>邮箱：<a href="mailto:you@example.com">you@example.com</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>项目</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>项目 A：银行营销预测</h3>
+            <p>使用逻辑回归 / XGBoost 预测客户是否购买定期存款，包含特征工程与模型评估。</p>
+            <a class="link" href="#" target="_blank" rel="noopener">项目链接</a>
+          </article>
+          <article class="card">
+            <h3>项目 B：共享单车可视化</h3>
+            <p>清洗骑行与天气数据，在 Tableau 中制作交互仪表盘并分析高峰期。</p>
+            <a class="link" href="#" target="_blank" rel="noopener">可视化链接</a>
+          </article>
+          <article class="card">
+            <h3>项目 C：时间序列 EDA</h3>
+            <p>对上车/下车时间序列做季节性分解、滚动均值与异常检测。</p>
+            <a class="link" href="#" target="_blank" rel="noopener">Notebook</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>联系我</h2>
+        <p>欢迎通过邮箱联系我：<a href="mailto:you@example.com">you@example.com</a></p>
+        <p>或在 LinkedIn 与我建立联系：<a href="#" target="_blank" rel="noopener">你的 LinkedIn 链接</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container row between center">
+      <small>© <span id="year"></span> Luna. All rights reserved.</small>
+      <small><a href="#">回到顶部 ↑</a></small>
+    </div>
+  </footer>
+
+  <script>
+    // 更新年份
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
